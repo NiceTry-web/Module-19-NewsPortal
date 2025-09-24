@@ -1,0 +1,15 @@
+<h1>Поиск новостей</h1>
+<form method="get">
+    Название: <input type="text" name="title" value="{{ request.GET.title }}">
+    Автор: <input type="text" name="author" value="{{ request.GET.author }}">
+    Позже даты: <input type="date" name="date" value="{{ request.GET.date }}">
+    <button type="submit">Поиск</button>
+</form>
+
+<ul>
+    {% for item in news_list %}
+        <li>{{ item.title }} — {{ item.author.username }} — {{ item.created_at }}</li>
+    {% empty %}
+        <li>Ничего не найдено</li>
+    {% endfor %}
+</ul>

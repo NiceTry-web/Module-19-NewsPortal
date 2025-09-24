@@ -1,0 +1,75 @@
+[
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "username": "admin",
+      "is_superuser": true,
+      "is_staff": true,
+      "is_active": true,
+      "password": "pbkdf2_sha256$600000$test$E2swx2zOBDmkfXjyBvXtEc0GE8W7FwL1zxxwX0NQIRk="
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 2,
+    "fields": {
+      "username": "author1",
+      "is_superuser": false,
+      "is_staff": false,
+      "is_active": true,
+      "password": "pbkdf2_sha256$600000$test$E2swx2zOBDmkfXjyBvXtEc0GE8W7FwL1zxxwX0NQIRk="
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 3,
+    "fields": {
+      "username": "author2",
+      "is_superuser": false,
+      "is_staff": false,
+      "is_active": true,
+      "password": "pbkdf2_sha256$600000$test$E2swx2zOBDmkfXjyBvXtEc0GE8W7FwL1zxxwX0NQIRk="
+    }
+  },
+  {
+    "model": "news.news",
+    "pk": 1,
+    "fields": {
+      "title": "Первая новость",
+      "content": "Содержимое первой тестовой новости.",
+      "created_at": "2025-01-01T12:00:00Z",
+      "author": 2
+    }
+  },
+  {
+    "model": "news.news",
+    "pk": 2,
+    "fields": {
+      "title": "Вторая новость",
+      "content": "Содержимое второй тестовой новости.",
+      "created_at": "2025-01-05T15:00:00Z",
+      "author": 3
+    }
+  },
+  {
+    "model": "news.article",
+    "pk": 1,
+    "fields": {
+      "title": "Первая статья",
+      "content": "Содержимое первой тестовой статьи.",
+      "created_at": "2025-01-10T18:00:00Z",
+      "author": 2
+    }
+  },
+  {
+    "model": "news.article",
+    "pk": 2,
+    "fields": {
+      "title": "Вторая статья",
+      "content": "Содержимое второй тестовой статьи.",
+      "created_at": "2025-01-12T20:00:00Z",
+      "author": 3
+    }
+  }
+]
